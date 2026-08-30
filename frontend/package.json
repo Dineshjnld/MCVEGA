@@ -1,0 +1,31 @@
+{
+  "name": "mcvega-command-center",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --configLoader native --host 127.0.0.1 --port 3000 --strictPort",
+    "build": "vite build --configLoader native",
+    "typecheck": "tsc --noEmit",
+    "start": "vite preview --configLoader native --host 127.0.0.1 --port 3000"
+  },
+  "dependencies": {
+    "@streamdown/cjk": "^1.0.3",
+    "@streamdown/code": "^1.1.1",
+    "@streamdown/math": "^1.0.2",
+    "@streamdown/mermaid": "^1.0.2",
+    "ai": "^7.0.85",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.37.0",
+    "radix-ui": "^1.6.7",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "streamdown": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.12",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.5.4",
+    "vite": "^6.1.0"
+  }
+}

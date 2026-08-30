@@ -1,0 +1,1 @@
+import{r as i,j as n}from"./index-BGw43Vv_.js";const p=i.memo(({className:s,children:e})=>{const r=e,t=typeof r=="string"?r.split(/\n{2,}/).filter(Boolean):null;return n.jsx("article",{className:s,"aria-label":"Evidence briefing",children:t?t.map((a,o)=>n.jsx("p",{children:a},o)):r})},(s,e)=>s.children===e.children);p.displayName="MessageResponse";export{p as MessageResponse};
